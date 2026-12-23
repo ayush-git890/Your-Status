@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-export const BACKEND_URL = 'https://your-status-dev.vercel.app/' || 'http://localhost:8900';
+export const BACKEND_URL = 'https://your-status-dev.vercel.app/';
 const API_BASE = `${BACKEND_URL}/api`;
 
 const api = axios.create({
